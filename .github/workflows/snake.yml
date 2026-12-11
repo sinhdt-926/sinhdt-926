@@ -1,4 +1,4 @@
-name: Generate Neon Arcade Snake
+name: Generate TokyoNight Snake
 
 on:
   # Run automatically every day at 00:00 UTC
@@ -22,13 +22,13 @@ jobs:
     timeout-minutes: 5
 
     steps:
-      - name: Generate GitHub Contributions Snake (Neon Arcade)
+      - name: Generate GitHub Contributions Snake (TokyoNight)
         uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-contribution-grid-snake.svg?palette=github-light&color_snake=#ff2a6d&color_dots=#f0eafc,#7b2cbf,#c77dff,#05d9e8,#f9f002
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=#ff2a6d&color_dots=#160b2e,#4c1d95,#9d4edd,#05d9e8,#f9f002
+            dist/github-contribution-grid-snake.svg?palette=github-light&color_snake=#7b2cbf&color_dots=#edf0f7,#c5d6f7,#8ab4f8,#4e7de9,#2e5cb8
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=#bf91f3&color_dots=#1a1b27,#283457,#3d59a1,#70a5fd,#7dcfff
 
       - name: Push Snake SVGs to the output branch
         uses: crazy-max/ghaction-github-pages@v4

@@ -2,7 +2,7 @@
   <img src="assets/banner.gif" alt="Pixel Art Coding Banner" width="100%" />
 </p>
 
-<h2 align="center">Hi there 👋, I'm Dang Truong Sinh</h2>
+<h1 align="center">Hi there 👋, I'm Dang Truong Sinh</h1>
 
 <p align="center">
   <picture>
